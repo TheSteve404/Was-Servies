@@ -46,12 +46,15 @@ h2{
   padding: 12px 20px; 
   
 }
-
+/* Entlich sind die Abstände zwischen den Boxen da war eicht ein Problem.
+aber magain-bottom hat es gefixt :) */
 .box-container {
   display: flex;
   gap: 20px;
   row-gap: 20px;
   bottom: 20px;
+  margin-bottom: 10px;
+  justify-content: center;
 }
 .infotext {
   color: rgb(107, 107, 104);
@@ -73,3 +76,4 @@ dialog {
   top:50%;
   left:50%;
 }
+
