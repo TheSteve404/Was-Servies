@@ -1,0 +1,9 @@
+[
+  { "text": "Willkommen bei WasNet!",        "seltenheit": "haeufig" },
+  { "text": "uwu",        "seltenheit": "haeufig" },
+  { "text": "Moin",                "seltenheit": "haeufig" },
+  { "text": "Jetzt mit 100 % mehr Text!",    "seltenheit": "ungewoehnlich" },
+  { "text": "Fast wie ein Creeper, nur leiser.", "seltenheit": "selten" },
+  { "text": "Du hast einen seltenen Text gefunden!", "seltenheit": "episch" },
+  { "text": "Das siehst du nur alle paar Tage.", "seltenheit": "legendaer" }
+]
