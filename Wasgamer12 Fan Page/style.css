@@ -1,0 +1,42 @@
+@font-face {
+    font-family: "Minecraft";
+    src: url("Minecraft.ttf") format("truetype");
+}
+
+@font-face {
+    font-family: "Minecraft Evenings";
+    src: url("Minecraft Evenings.ttf") format("truetype");
+}
+
+@font-face {
+    font-family: "Minecraft Wingdings";
+    src: url("Minecraft Wingdings.ttf") format("truetype");
+}
+body {
+    background-color: #9f0cbd;
+    color: #ffffff;
+    font-family: "Minecraft", sans-serif;
+    margin: 0;
+    padding: 0;
+}
+.header {
+    background-color: #fd1ddf;
+    padding: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+}
+.headertext {
+    font-family: "Minecraft Evenings", sans-serif;
+    color: #ffffff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+}
+.logo {
+    width: 80px;
+    height: auto;
+    margin-right: 10px;
+}
