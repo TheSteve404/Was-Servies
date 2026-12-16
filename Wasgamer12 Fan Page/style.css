@@ -40,3 +40,34 @@ body {
     height: auto;
     margin-right: 10px;
 }
+.box {
+box-sizing: border-box;
+width: 330px;
+min-height: 60px;
+height: auto;
+background-color: #fd1ddf;
+border: 1px solid #000000;
+border-radius: 30px;
+padding: 20px;
+}
+
+.box form {
+width: 100%;
+box-sizing: border-box;
+}
+
+.box form input,
+.box form textarea,
+.box form button {
+max-width: 100%;
+box-sizing: border-box;
+}
+button{
+  border-radius: 30px;
+  border:1px solid #489624; 
+background-color: #fd1ddf;
+  background-color: #333634;
+  color: white;
+}
+
+
