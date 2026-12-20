@@ -69,5 +69,6 @@ background-color: #fd1ddf;
   background-color: #333634;
   color: white;
 }
-
-
+progress {
+  accent-color: #FF0000;
+}
