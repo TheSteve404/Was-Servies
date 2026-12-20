@@ -50,6 +50,8 @@
       Also mach Abo ;]
     </h3>
     
+    
+    
 <progress id="subscriberProgress" value="0" max="100"></progress>
 <span id="subscriberCount">Lädt...</span><h3>Alle 30 min wird es wird es geupdated.</h3>
 
@@ -62,6 +64,10 @@ function showSubscriberCount(data) {
         count + " / 100";
 }
 </script>
+<h3>Mach die Benachrichtigungen an mit du Meilensteine nicht verpasst !</h3>
+<button onclick="Notification.requestPermission()">
+    Benachrichtigungen aktivieren
+ </button>
 
 <script src="https://script.google.com/macros/s/AKfycbwiEXxzKnTvfrpVV29QTsaZ8ytSBBq3wP1l98uB7kS9GDjNvWgeHpF3W-XYn52xodl80A/exec?prefix=showSubscriberCount"></script>
 
@@ -132,9 +138,35 @@ document.getElementById("contact-form-jln43chg").addEventListener("submit", asyn
     <p>
       <h3></h3>
     </p>
+   <!--Code für den Youtube Url Parameter-->
+   <script>
+   const params = new URLSearchParams(window.location.search);
+
+   if (params.get("from") === "youtube") {
+       alert("Willkommen von Youtube");
+   }
+   </script>
+
+<!--Code für notification bei 50 Abos--> 
+<script>
+let notificationSent = false;
+
+setInterval(() => {
+    if (
+        count >= 50 &&
+        !notificationSent &&
+        Notification.permission === "granted"
+    ) {
+        new Notification("Wasgamer12 Fanpage", {
+            body: "Glückwunsch! Wasgamer12 hat 50 Abonnenten erreicht!",
+            icon: "ytpg.png"
+        });
+
+        notificationSent = true;
+    }
+}, 500);
+</script>
    
-    
-    
+
 </body>
 </html>
-

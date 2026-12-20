@@ -64,10 +64,9 @@ box-sizing: border-box;
 }
 button{
   border-radius: 30px;
-  border:1px solid #489624; 
-background-color: #fd1ddf;
-  background-color: #333634;
-  color: white;
+  border:1px solid #470041; 
+background-color: #c50aac;
+color: white;
 }
 progress {
   accent-color: #FF0000;
