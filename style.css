@@ -76,4 +76,36 @@ dialog {
   top:50%;
   left:50%;
 }
+        #article-popup {
+            display: none;
+            position: fixed;
+            inset: 0;
+            background: rgba(0, 0, 0, 0.8);
+            justify-content: center;
+            align-items: center;
+            z-index: 9999;
+        }
 
+        .article-window {
+            background: #18191a;
+            color: white;
+            padding: 30px;
+            border-radius: 15px;
+            width: 80%;
+            max-width: 800px;
+            max-height: 80vh;
+            overflow-y: auto;
+        }
+
+        .article-close {
+            float: right;
+            cursor: pointer;
+            font-size: 20px;
+        }
+
+      
+.box button {
+    display: block;
+    margin: 0 auto;
+    transform: translateY(-20px);
+}

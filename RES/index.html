@@ -3,37 +3,85 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Was Servies  Ressourcen </title>
+    <title>Was Servies Ressourcen</title>
     <link rel="stylesheet" href="../style.css">
-    
+    <script src="https://cdn.jsdelivr.net/npm/mustache@4.2.0/mustache.min.js"></script>
+
+   
+</head>
+
+<body>
+
 <header>
     <h1>Was Servies</h1>
-    
-
 </header>
-<body>
-    
+
     <h2>Willkommen auf der Was Servies Ressourcen Seite!
         Hier findest du eine Sammlung von Ressourcen, die ich für dich zusammengestellt habe.
     </h2>
-<div class="box-container">
-    <div class="box">
-        <h2><a href="a/Willkommen.html">Artikel:Willkommen</a></h2>
+
+    <div class="box-container">
+
+        <div class="box">
+            <h2>Artikel:Willkommen</h2>
+
+            <button onclick="loadArticles('a/1.json')">
+                Artikel laden
+            </button>
+        </div>
+
+        <div class="box">
+            <h2>Bald kommt mehr!</h2>
+        </div>
+
     </div>
-    <div class="box">
-        <h2>Bald kommt mehr!</h2>
-</div>
-</div>
+
 <footer>
-        <p>
-            <div class="infotext">&copy; 2026 Was Servies. Alle Rechte vorbehalten. <a href="../index.html">Zurück zur Startseite</a></div>
-                </div>
-            </p>
+    <p>
+        <div class="infotext">
+            &copy; 2026 Was Servies. Alle Rechte vorbehalten.
+            <a href="../index.html">Zurück zur Startseite</a>
+        </div>
+    </p>
+</footer>
+
+
+<div id="article-popup">
+    <div class="article-window">
+        <button class="article-close" onclick="closeArticle()">✕</button>
+        <div id="articles"></div>
+    </div>
+</div>
+
+
+<script id="article-template" type="x-tmpl-mustache">
+    <article>
+        <h2>{{title}}</h2>
+        <p>Autor: {{author}}</p>
+        <p>{{date}}</p>
+        {{{content}}}
+    </article>
+</script>
+
+
+<script>
+function loadArticles(jsonFile) {
+    fetch(jsonFile)
+        .then(response => response.json())
+        .then(data => {
+            const template = document.getElementById("article-template").innerHTML;
+
+            document.getElementById("articles").innerHTML =
+                Mustache.render(template, data);
+
+            document.getElementById("article-popup").style.display = "flex";
+        });
+}
+
+function closeArticle() {
+    document.getElementById("article-popup").style.display = "none";
+}
+</script>
+
 </body>
-
-
-
-
-
-
 </html>
