@@ -120,18 +120,14 @@ button:disabled {
 .Inventory .Slot {
     width: 18px;
     height: 18px;
-    background-image: url("Texturen/Slot.png");
+    background-image: url("Texturen/slot.png");
     background-repeat: no-repeat;
     transform: scale(1.6);
-    
- 
-      
 }
 .Slot img {
   width: 16px;
   height: 16px;
   transform: scale(1.6);
-
 }
 
 .Player {
