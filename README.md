@@ -3,6 +3,7 @@ Dies ist das Sammel Repo für meine  Homepage die einzelnen Readme sind Hier dru
 Die Core Domain ist: https://was-servies.pages.dev
 
 # MC Style Library
+Die Show Case URL ist : https://was-servies.pages.dev/PRO/Mc%20Style/showcase
 
 Die MC Style Library bietet verschiedene Elemente im Minecraft-Stil, die du auf deiner eigenen Webseite verwenden kannst.
 
