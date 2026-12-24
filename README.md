@@ -1,7 +1,6 @@
 ﻿# Web Services
 Dies ist das Sammel Repo für meine  Homepage die einzelnen Readme sind Hier drunter:
 Die Core Domain ist: https://was-servies.pages.dev
-# Mc Styles
 
 # MC Style Library
 
